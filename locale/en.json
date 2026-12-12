@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sound Notify",
+    "description": "Play local system sounds when a turn finishes or approval is requested, with volume slider and sound controls."
+  }
+}

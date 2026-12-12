@@ -1,0 +1,6 @@
+# Bundle patch layer for dsh-sound-notify.
+# User-facing settings are edited via the Plugins UI (volatile config) or in
+# the profile's cordis.patch.yml (id: sound-notify).
+- insert:
+    - id: sound-notify
+      name: dsh-sound-notify

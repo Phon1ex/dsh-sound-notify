@@ -1,0 +1,58 @@
+{
+  "name": "dsh-sound-notify",
+  "version": "1.2.0",
+  "description": "DeepSeek Harness 音效提醒插件：任务完成 / 需要授权时在本机播放系统音效，支持图形界面音量滑块、音效选择与实时试听",
+  "license": "MIT",
+  "author": "Phon1ex",
+  "type": "module",
+  "icon": "icon.svg",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Phon1ex/dsh-sound-notify.git"
+  },
+  "homepage": "https://github.com/Phon1ex/dsh-sound-notify#readme",
+  "bugs": {
+    "url": "https://github.com/Phon1ex/dsh-sound-notify/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "sound",
+    "notification"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/client.js",
+    "locale/*.json",
+    "vendor/*.mjs",
+    "vendor/LICENSE-MIT.txt",
+    "cordis.patch.yml",
+    "icon.svg",
+    "selftest.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}
